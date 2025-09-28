@@ -1,0 +1,8 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/BirdStyle.uss?fileID=7433441132597879392&amp;guid=2faf62feaeda8c047afd34e00ec37b87&amp;type=3#BirdStyle" />
+    <ui:VisualElement style="flex-grow: 1; width: auto; height: auto;">
+        <ui:VisualElement name="Container" style="flex-grow: 1;">
+            <ui:Label text="0" name="LabelScore" class="label" style="white-space: pre; -unity-text-align: middle-left;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

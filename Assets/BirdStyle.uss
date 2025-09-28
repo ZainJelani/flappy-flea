@@ -1,0 +1,11 @@
+:root {
+}
+
+.label {
+    -unity-font-definition: url("project://database/Assets/DIMITRI_.TTF?fileID=12800000&guid=40565a6ced66a334389e17eb82acb63a&type=3#DIMITRI_");
+    font-size: 50px;
+    -unity-font-style: normal;
+    -unity-text-align: middle-left;
+    -unity-text-outline-color: rgb(255, 255, 255);
+    -unity-text-outline-width: 2px;
+}
